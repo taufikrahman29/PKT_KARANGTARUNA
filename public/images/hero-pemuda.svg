@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1200" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#071A33" />
+      <stop offset="55%" stop-color="#0B2545" />
+      <stop offset="100%" stop-color="#1D4ED8" />
+    </linearGradient>
+    <linearGradient id="hill" x1="0" y1="440" x2="1200" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E3A8A" />
+      <stop offset="100%" stop-color="#071A33" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="720" fill="url(#sky)" />
+  <circle cx="960" cy="150" r="180" fill="#60A5FA" opacity="0.14" />
+  <circle cx="960" cy="150" r="110" fill="#93C5FD" opacity="0.18" />
+  <path d="M0 500 Q300 390 620 470 T1200 430 L1200 720 L0 720 Z" fill="url(#hill)" />
+  <path d="M0 570 Q360 490 760 560 T1200 520 L1200 720 L0 720 Z" fill="#0B2545" opacity="0.88" />
+  <g fill="#EFF6FF" opacity="0.92">
+    <circle cx="380" cy="340" r="32" />
+    <path d="M332 480 C332 415 352 385 380 385 C408 385 428 415 428 480 Z" />
+    <circle cx="520" cy="310" r="36" />
+    <path d="M466 480 C466 405 490 365 520 365 C550 365 574 405 574 480 Z" />
+    <circle cx="660" cy="335" r="32" />
+    <path d="M612 480 C612 415 632 385 660 385 C688 385 708 415 708 480 Z" />
+    <circle cx="800" cy="355" r="28" />
+    <path d="M756 480 C756 420 774 395 800 395 C826 395 844 420 844 480 Z" />
+  </g>
+  <rect x="64" y="54" width="290" height="44" rx="22" fill="#FFFFFF" opacity="0.15" />
+  <text x="209" y="82" text-anchor="middle" font-family="system-ui,sans-serif" font-size="16" font-weight="700" fill="#EFF6FF">ILUSTRASI KEGIATAN PEMUDA [DEMO]</text>
+  <text x="600" y="618" text-anchor="middle" font-family="system-ui,sans-serif" font-size="28" font-weight="700" fill="#FFFFFF">KARANG TARUNA KECAMATAN CIKANCUNG</text>
+  <text x="600" y="655" text-anchor="middle" font-family="system-ui,sans-serif" font-size="18" fill="#BFDBFE">Kabupaten Bandung • Jawa Barat • 9 Unit Desa Bersatu</text>
+</svg>

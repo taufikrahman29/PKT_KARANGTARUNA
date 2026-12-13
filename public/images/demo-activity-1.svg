@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <rect width="800" height="450" fill="#0B2545" />
+  <circle cx="680" cy="90" r="140" fill="#3B82F6" opacity="0.2" />
+  <circle cx="120" cy="380" r="120" fill="#60A5FA" opacity="0.14" />
+  <rect x="48" y="42" width="180" height="34" rx="17" fill="#2563EB" />
+  <text x="138" y="64" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">DOKUMENTASI [DEMO]</text>
+  <text x="400" y="215" text-anchor="middle" font-family="system-ui,sans-serif" font-size="26" font-weight="700" fill="#FFFFFF">KONSOLIDASI &amp; KEGIATAN PEMUDA</text>
+  <text x="400" y="255" text-anchor="middle" font-family="system-ui,sans-serif" font-size="16" fill="#BFDBFE">Karang Taruna Kecamatan Cikancung • Kabupaten Bandung</text>
+</svg>
