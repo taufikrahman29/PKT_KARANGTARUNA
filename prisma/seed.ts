@@ -141,7 +141,7 @@ async function main() {
         phone: "0812-0000-0000 [DEMO]",
         email: `karta.${v.slug}@cikancung.demo.id`,
         address: `Sekretariat ${unitName}, Kantor ${v.name}, Kec. Cikancung, Kab. Bandung`,
-        logoUrl: "/images/logo-karta.svg",
+        logoUrl: "/images/logo-karta.png",
         bannerUrl: "/images/demo-activity-1.svg",
         profileText: `[DEMO] ${unitName} adalah wadah pengembangan generasi muda dan penggerak kegiatan sosial kemasyarakatan di tingkat ${v.name}, Kecamatan Cikancung. Data profil resmi dapat diperbarui langsung oleh pengurus unit desa melalui dashboard.`,
         workPrograms: `[DEMO] 1. Bakti Sosial Pemuda ${v.name}\n2. Pelatihan Kewirausahaan & Ekonomi Kreatif\n3. Pembinaan Olahraga & Seni Budaya Lokal\n4. Tanggap Darurat & Lingkungan Bersih`,
@@ -252,7 +252,7 @@ async function main() {
       heroSubtitle:
         "Portal digital resmi pusat informasi, pelayanan aspirasi masyarakat, kolaborasi 9 unit desa, dan layanan ekonomi pemuda di Kabupaten Bandung – Jawa Barat.",
       heroImageUrl: "/images/hero-pemuda.svg",
-      logoUrl: "/images/logo-karta.svg",
+      logoUrl: "/images/logo-karta.png",
       chairpersonName: "Ketua Karang Taruna Kec. Cikancung [DEMO]",
       chairpersonTitle: "Ketua Karang Taruna Kecamatan Cikancung (Periode Resmi Dapat Diperbarui Admin)",
       chairpersonPhoto: "/images/avatar-placeholder.svg",

@@ -142,9 +142,9 @@ export default async function DashboardHomePage() {
         <div className="flex items-center justify-between gap-4">
           <div className="flex items-center gap-3.5">
             <img
-              src="/images/logo-karta.svg"
+              src="/images/logo-karta.png"
               alt="Logo"
-              className="w-12 h-12 rounded-full bg-white p-1 shadow-md"
+              className="w-12 h-12 rounded-full bg-white p-1 object-contain shadow-md"
             />
             <div>
               <h1 className="text-xl sm:text-2xl font-extrabold">Halo {user.fullName},</h1>

@@ -111,7 +111,7 @@ export default function DashboardPengaturanPage() {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div className="flex items-center gap-3">
-            <img src={form.logoUrl || "/images/logo-karta.svg"} alt="Logo" className="w-12 h-12 rounded-xl border object-cover" />
+            <img src={form.logoUrl || "/images/logo-karta.png"} alt="Logo" className="w-12 h-12 rounded-xl border bg-white p-0.5 object-contain" />
             <label className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl border text-xs font-bold cursor-pointer">
               <Upload className="w-4 h-4" /> Ganti Logo
               <input type="file" accept="image/*" className="hidden" onChange={(e) => e.target.files?.[0] && handleUpload(e.target.files[0], "logoUrl")} />

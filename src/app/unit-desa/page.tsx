@@ -89,9 +89,9 @@ export default async function UnitDesaIndexPage({
                   <div>
                     <div className="flex items-center gap-3.5 mb-4">
                       <img
-                        src={u.logoUrl || "/images/logo-karta.svg"}
+                        src={u.logoUrl || "/images/logo-karta.png"}
                         alt={u.name}
-                        className="w-14 h-14 rounded-2xl border border-blue-100 bg-blue-50 p-1 shrink-0"
+                        className="w-14 h-14 rounded-2xl border border-blue-100 bg-white p-1 object-contain shrink-0"
                       />
                       <div>
                         <span className="inline-flex items-center gap-1 text-[11px] font-bold text-blue-700 uppercase">

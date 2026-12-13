@@ -62,9 +62,9 @@ export default async function UnitDesaDetailPage({
             </Link>
             <div className="flex flex-col sm:flex-row items-start sm:items-center gap-5">
               <img
-                src={unit.logoUrl || "/images/logo-karta.svg"}
+                src={unit.logoUrl || "/images/logo-karta.png"}
                 alt={unit.name}
-                className="w-20 h-20 rounded-2xl bg-white p-1.5 shadow-lg"
+                className="w-20 h-20 rounded-2xl bg-white p-1.5 object-contain shadow-lg"
               />
               <div>
                 <span className="inline-flex items-center gap-1 text-xs font-bold uppercase tracking-wider text-blue-300">

@@ -113,9 +113,9 @@ export default async function HomePage() {
             {/* Top Brand Strip */}
             <div className="flex items-center gap-4">
               <img
-                src={profile?.logoUrl || "/images/logo-karta.svg"}
+                src={profile?.logoUrl || "/images/logo-karta.png"}
                 alt="Logo Karang Taruna Kecamatan Cikancung"
-                className="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-white p-1 shadow-md shrink-0"
+                className="w-12 h-12 sm:w-14 sm:h-14 object-contain drop-shadow-[0_2px_8px_rgba(0,0,0,0.35)] shrink-0"
               />
               <div className="w-0.5 h-11 bg-white/50 shrink-0" />
               <div className="min-w-0">

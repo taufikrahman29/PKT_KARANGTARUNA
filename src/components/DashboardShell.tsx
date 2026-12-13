@@ -175,9 +175,9 @@ export function DashboardShell({
         <div className="h-16 px-5 border-b border-white/10 flex items-center justify-between">
           <Link href="/dashboard" className="flex items-center gap-3">
             <img
-              src="/images/logo-karta.svg"
+              src="/images/logo-karta.png"
               alt="Logo"
-              className="w-9 h-9 rounded-xl bg-white p-0.5 shadow-sm"
+              className="w-9 h-9 rounded-xl bg-white p-1 object-contain shadow-sm"
             />
             <div className="leading-tight">
               <div className="text-sm font-extrabold text-white tracking-tight">KARTA ADMIN</div>

@@ -88,7 +88,7 @@ export default function LoginPage() {
               <ArrowLeft className="w-4 h-4" /> Kembali ke Beranda
             </Link>
             <div className="flex items-center gap-3 mb-4">
-              <img src="/images/logo-karta.svg" alt="Logo" className="w-12 h-12 rounded-xl bg-white p-1" />
+              <img src="/images/logo-karta.png" alt="Logo" className="w-12 h-12 rounded-xl bg-white p-1 object-contain" />
               <div>
                 <div className="font-extrabold text-sm">PORTAL DIGITAL</div>
                 <div className="text-xs text-blue-300">Karang Taruna Kec. Cikancung</div>

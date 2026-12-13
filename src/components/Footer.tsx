@@ -29,9 +29,9 @@ export function Footer({ profile }: FooterProps) {
         <div className="space-y-4">
           <div className="flex items-center gap-3">
             <img
-              src={profile?.logoUrl || "/images/logo-karta.svg"}
+              src={profile?.logoUrl || "/images/logo-karta.png"}
               alt="Logo Karang Taruna"
-              className="w-11 h-11 rounded-xl bg-white p-0.5"
+              className="w-11 h-11 rounded-xl bg-white p-1 object-contain"
             />
             <div>
               <div className="font-bold text-white text-base">

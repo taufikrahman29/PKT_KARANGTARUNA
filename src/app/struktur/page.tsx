@@ -31,9 +31,9 @@ export default async function StrukturPage() {
         <section className="bg-gradient-to-br from-[#0F172A] via-[#450A0A] to-[#991B1B] text-white py-14 pb-20 px-4 sm:px-6 no-print">
           <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center gap-6">
             <img
-              src={profile?.logoUrl || "/images/logo-karta.svg"}
+              src={profile?.logoUrl || "/images/logo-karta.png"}
               alt="Logo Resmi Karang Taruna Kecamatan Cikancung"
-              className="w-20 h-20 rounded-2xl bg-white p-1.5 shadow-xl shrink-0"
+              className="w-20 h-20 rounded-2xl bg-white p-1.5 object-contain shadow-xl shrink-0"
             />
             <div className="space-y-2">
               <div className="flex flex-wrap items-center gap-2 text-xs font-extrabold uppercase tracking-widest text-red-200">

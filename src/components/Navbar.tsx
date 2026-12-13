@@ -26,7 +26,7 @@ interface NavUser {
   role: { code: string; name: string };
 }
 
-export function Navbar({ logoUrl = "/images/logo-karta.svg" }: { logoUrl?: string | null }) {
+export function Navbar({ logoUrl = "/images/logo-karta.png" }: { logoUrl?: string | null }) {
   const pathname = usePathname();
   const router = useRouter();
   const { theme, toggleTheme } = useTheme();
@@ -84,9 +84,9 @@ export function Navbar({ logoUrl = "/images/logo-karta.svg" }: { logoUrl?: strin
         {/* Brand Logo */}
         <Link href="/" className="flex items-center gap-3 shrink-0 group">
           <img
-            src={logoUrl || "/images/logo-karta.svg"}
+            src={logoUrl || "/images/logo-karta.png"}
             alt="Logo Karang Taruna Kecamatan Cikancung"
-            className="w-10 h-10 rounded-xl shadow-sm ring-1 ring-blue-900/10 object-cover group-hover:scale-105 transition-transform"
+            className="w-10 h-10 rounded-xl shadow-sm ring-1 ring-blue-900/10 bg-white p-0.5 object-contain group-hover:scale-105 transition-transform"
           />
           <div className="leading-tight whitespace-nowrap">
             <div className="text-sm sm:text-base font-extrabold text-[#071B4D] dark:text-white tracking-tight">
